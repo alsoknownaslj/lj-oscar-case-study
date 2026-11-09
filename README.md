@@ -18,7 +18,7 @@ The case study is done (2026-11-02). Start with the final report.
   precise than random picks.
 
 <!-- AUTO:reports:BEGIN -->
-- [`2026-11-02_case-study-report.md`](reports/2026-11-02_case-study-report.md): Classifying member health status from medical and prescription drug usage ([PDF](reports/2026-11-02_case-study-report.pdf))
+- [`2026-11-02_case-study-report.md`](reports/2026-11-02_case-study-report.md): Classifying member health status from medical and prescription drug usage ([HTML](reports/2026-11-02_case-study-report.html), [PDF](reports/2026-11-02_case-study-report.pdf))
 - [`2026-11-02_eda-session.md`](reports/2026-11-02_eda-session.md): EDA before the definition: what two days of exploration established
 - [`notebooks/01_final_report.ipynb`](notebooks/01_final_report.ipynb): Final report — supporting notebook
 <!-- AUTO:reports:END -->
